@@ -1,0 +1,28 @@
+@baseUrl = http://localhost:3333/api/v1
+
+### Listar livros
+GET {{baseUrl}}/books
+
+### Buscar livro
+GET {{baseUrl}}/books/d459486c142
+
+### Criar livro
+POST {{baseUrl}}/books
+Content-Type: application/json
+
+{
+  "title": "Livro de teste",
+  "pages": 250
+}
+
+### Atualizar livro
+PUT {{baseUrl}}/books/d459486c142
+Content-Type: application/json
+
+{
+  "title": "Teste atualizado",
+  "pages": 300
+}
+
+### Excluir livro
+DELETE {{baseUrl}}/books/d459486c142
